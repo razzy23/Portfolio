@@ -30,7 +30,7 @@ tick(); if (!reduce) setInterval(tick, 1000);
 
 /* badges: tilt on hover, tap to add to the hoard */
 const PODIUM = [['dragonslayer', 'The Dragonslayer', '1st place'], ['duelist', 'The Duelist', '2nd place'], ['brawler', 'The Brawler', '3rd place']];
-const MILES = [['pointhunter', 'Point Hunter', 'Milestone'], ['answerseeker', 'Answer Seeker', 'Milestone'], ['startersgambit', "Starter's Gambit", 'Milestone']];
+const MILES = [['startersgambit', "Starter's Gambit", 'Solve your first problem'], ['answerseeker', 'Answer Seeker', 'Solve 10 problems'], ['pointhunter', 'Point Hunter', 'Score over 1.5k points']];
 const card = ([f, n, p], i) => `<button class="badge reveal" style="--d:${i * .07}s" data-f="${f}" data-n="${n}" data-tip="add to hoard"><img class="disc" src="${A + f}.webp" alt="${n} badge" width="900" height="900" loading="lazy"><span class="nm">${n}</span><span class="pl">${p}</span></button>`;
 $('#podium').innerHTML = PODIUM.map(card).join(''); $('#miles').innerHTML = MILES.map(card).join('');
 $$('.badges .reveal').forEach(n => Kit.observe(n));
