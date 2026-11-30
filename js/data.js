@@ -53,6 +53,7 @@ window.SITE = {
       items: [
         { title: 'RevolUX 3.0', year: '2024', role: 'Project lead · concept + key pieces', tools: ['Figma', 'Photoshop', 'Leonardo AI'], desc: 'A retro arcade look for RevolUX 3.0, an inter-university UI/UX designathon: launch carousel, social posts and delegate merch, built from wireframe meshes, terminal windows and 1980s game screens.', link: 'case/revolux.html', cta: 'Open case study →', cover: 'assets/work/revolux/logo.png', contain: true, bg: '#04120B' },
         { title: 'MadHack 2023 Concept', year: '2023', role: 'Brand design', tools: ['Figma', 'Brand identity', 'Illustration'], desc: 'Brand guidelines for MadHack 2023, the mobile app hackathon by the IEEE Student Branch of UCSC: logo system, colour, typography, mascot elements, swags and awards.', link: 'case/madhack.html', cta: 'Open case study →', cover: 'assets/work/madhack/logos/icon.svg', contain: true, bg: '#100B30' },
+        { title: 'ReidXtreme', year: '2021', role: 'Digital artist', tools: ['Digital illustration', 'Photo-manipulation'], desc: 'Dragon artwork for ReidXtreme, a competitive programming hackathon by the ACM Student Chapter and IEEE Student Branch of UCSC: a hatching-egg launch, a hand-drawn countdown screen, a claw pointer and six award badges.', link: 'case/reidxtreme.html', cta: 'Open case study →', cover: 'assets/work/reidxtreme/thumb.webp', contain: true, bg: '#060908' },
       ]
     },
     video: {

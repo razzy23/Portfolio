@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ReidXtreme — Dragon artwork for a coding hackathon · Rav</title>
+<meta name="description" content="ReidXtreme 2021: digital art for a competitive programming hackathon. A dragon egg launch, a hand-drawn countdown screen, a claw pointer and six award badges.">
+<link rel="icon" type="image/webp" href="../assets/work/reidxtreme/thumb.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/case-common.css">
+<link rel="stylesheet" href="../css/reidxtreme.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="back" href="../index.html#graphics" data-tip="back to portfolio">
+      <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M56.8488 24.4345C56.8488 27.5298 55.9766 30.2877 54.2322 32.7083C52.5076 35.129 50.2577 36.875 47.4825 37.9464L56.8488 50H43.9739L35.9456 38.869H15.2208V50H3V22.2208C3 15.4714 8.47144 10 15.2208 10H42.4277C45.084 10 47.5024 10.6548 49.6829 11.9643C51.8634 13.254 53.5979 14.9901 54.8864 17.1726C56.1947 19.3552 56.8488 21.7758 56.8488 24.4345ZM19.2208 18.869C17.0117 18.869 15.2208 20.6599 15.2208 22.869V30H27.1591H39.0975C40.6238 30 41.9222 29.4544 42.9926 28.3631C44.0829 27.2718 44.628 25.9623 44.628 24.4345C44.628 22.9067 44.0829 21.5972 42.9926 20.506C41.9222 19.4147 40.6238 18.869 39.0975 18.869H19.2208Z"/></svg>
+      <span>← portfolio</span>
+    </a>
+    <nav class="chips" id="chips" aria-label="Sections"></nav>
+    <div class="hoard" data-tip="badges in your hoard"><b id="hoard">0</b><small>/6</small></div>
+  </div>
+  <div class="bar" id="bar" aria-hidden="true"></div>
+</header>
+
+<img class="reach" id="reach" src="../assets/work/reidxtreme/claw.webp" alt="" aria-hidden="true">
+
+<main>
+  <!-- cover -->
+  <section class="cover" id="top" data-title="the egg">
+    <div class="wrap hero">
+      <div class="hero-text">
+        <h1 class="reveal"><img src="../assets/work/reidxtreme/logo.webp" alt="ReidXtreme" width="1400" height="860"></h1>
+        <p class="tag reveal" style="--d:.08s">Dragons, eggs and claws for a competitive programming hackathon.</p>
+        <div class="meta reveal" style="--d:.14s">
+          <div><small>Project</small><b>Event artwork</b></div>
+          <div><small>Year</small><b>2021</b></div>
+          <div><small>For</small><b>ACM Student Chapter × IEEE Student Branch, UCSC</b></div>
+          <div><small>My role</small><b>Digital artist</b></div>
+          <div><small>Made with</small><b>Digital hand-drawing · photo-manipulation</b></div>
+        </div>
+      </div>
+      <div class="hero-egg reveal" style="--d:.1s">
+        <button class="nest" id="nest" data-tip="tap the egg" aria-label="Dragon egg. Tap it to hatch.">
+          <img class="egg" id="egg" src="../assets/work/reidxtreme/egg.webp" alt="A black dragon egg with glowing green cracks" width="900" height="1188">
+          <img class="hatch" id="hatch" src="../assets/work/reidxtreme/hatch.webp" alt="The hatchling looking out of the egg with one wing showing" width="1400" height="1400" loading="lazy">
+        </button>
+        <p class="nest-hint" id="nestHint">Tap the egg <span id="taps">0/3</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- launch -->
+  <section id="launch" data-title="the launch">
+    <div class="wrap">
+      <h2 class="reveal">A launch that hatched</h2>
+      <p class="lede reveal">The launch campaign was built around a dragon egg. In the days before, the posts showed the egg cracking open. On launch day the hatchling stepped out and showed its wing. Drag the slider to watch it hatch.</p>
+      <div class="hatchery reveal" id="hatchery">
+        <img src="../assets/work/reidxtreme/hatch.webp" alt="Launch day post: the hatchling with its wing out" width="1400" height="1400" loading="lazy">
+        <div class="before" id="before"><img src="../assets/work/reidxtreme/egg.webp" alt="Pre-launch post: the cracked, empty egg" width="900" height="1188" loading="lazy"></div>
+        <span class="lbl l">Days before</span><span class="lbl r">Launch day</span>
+        <input type="range" id="hatchRange" min="0" max="100" value="55" aria-label="Slide between the pre-launch egg and the launch-day hatchling">
+        <i class="handle" id="handle" aria-hidden="true"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- countdown -->
+  <section id="countdown" data-title="the countdown">
+    <div class="wrap">
+      <h2 class="reveal">Something is watching</h2>
+      <p class="lede reveal">I hand-drew the background for the website's countdown page: a dragon's eye glowing out of the dark. The timer below is recreated for this page.</p>
+      <div class="screen-eye reveal" id="eyeBox">
+        <img src="../assets/work/reidxtreme/eye.webp" alt="Hand-drawn countdown background: a glowing green dragon eye in the dark" width="1600" height="900" loading="lazy">
+        <i class="glow" aria-hidden="true"></i>
+        <div class="timer" aria-hidden="true"><span><b id="tD">00</b><small>days</small></span><span><b id="tH">00</b><small>hours</small></span><span><b id="tM">00</b><small>mins</small></span><span><b id="tS">00</b><small>secs</small></span></div>
+      </div>
+      <p class="small-note reveal">The claw you see reaching down the side of this page was drawn for the same site, where it worked as a pointer and as decoration on posts.</p>
+    </div>
+  </section>
+
+  <!-- badges -->
+  <section id="badges" data-title="the badges">
+    <div class="wrap">
+      <h2 class="reveal">Six badges to hoard</h2>
+      <p class="lede reveal">Winners and milestone-makers earned badges, each with its own dragon. Tap one to add it to your hoard.</p>
+      <h3 class="row-title reveal">The podium</h3>
+      <div class="badges podium" id="podium"></div>
+      <h3 class="row-title reveal">Milestones</h3>
+      <div class="badges" id="miles"></div>
+      <div class="insta reveal">
+        <button class="shot" data-src="badgeinsta.webp" data-alt="Social post showing the full badge collection" data-tip="zoom in"><img src="../assets/work/reidxtreme/badgeinsta.webp" alt="Social post showing the full badge collection" width="1080" height="1080" loading="lazy"></button>
+        <div><h3>On social</h3><p>The full collection was shared as one post, so everyone could see what was up for grabs before the contest started.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="end">
+    <div class="wrap">
+      <h2>Back to the <span class="hl">lair?</span></h2>
+      <p class="lede" style="margin-inline:auto">Thanks for stopping by. ReidXtreme was organised by the ACM Student Chapter and the IEEE Student Branch of UCSC. The ReidXtreme logo was designed by another member of the team.</p>
+      <div class="row"><a class="btn" href="../index.html#graphics">← Back to Graphics</a><button class="btn ghost" id="toTop">Back to top ↑</button></div>
+    </div>
+  </footer>
+</main>
+
+<div class="lb" id="lb" hidden><button class="x" aria-label="Close">✕</button><img id="lbImg" alt=""></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="pointer" id="pointer" aria-hidden="true"><svg viewBox="0 0 30 29"><path d="M19.241 14.2809L27.8131 11.3182C28.9603 10.9217 28.9312 9.28928 27.7706 8.93395L2.88267 1.31424C1.81923 0.988654 0.889727 2.10587 1.40332 3.09234L13.4708 26.2708C14.0055 27.298 15.5279 27.1133 15.8015 25.988L18.4321 15.1697C18.5329 14.7551 18.8377 14.4202 19.241 14.2809Z" stroke-width="2.5" stroke-linejoin="round"/></svg><span class="pill"></span></div>
+
+<script src="../js/cursor.js"></script>
+<script src="../js/kit.js"></script>
+<script src="../js/reidxtreme.js"></script>
+</body>
+</html>
